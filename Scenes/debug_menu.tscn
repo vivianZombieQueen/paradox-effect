@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://qeafda37h8pn"]
+
+[ext_resource type="Script" uid="uid://duv3e15cebhvm" path="res://Scripts/Debug/debugMenu.gd" id="1_842g3"]
+
+[node name="DebugMenu" type="Control" unique_id=1113221071]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_842g3")
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=523307696]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -177.5
+offset_top = 76.0
+offset_right = 177.5
+offset_bottom = 107.0
+grow_horizontal = 2
+placeholder_text = "Enter Seed:"
+emoji_menu_enabled = false
+virtual_keyboard_type = 2
+caret_blink = true
+caret_blink_interval = 0.3
+caret_mid_grapheme = true
+
+[connection signal="text_submitted" from="LineEdit" to="." method="_on_line_edit_text_submitted"]

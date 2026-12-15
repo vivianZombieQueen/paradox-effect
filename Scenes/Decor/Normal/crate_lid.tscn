@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bfcx3a0gqh56g"]
+
+[ext_resource type="Script" uid="uid://3rxf454548m1" path="res://Scripts/Props/prop.gd" id="1_4gyqh"]
+[ext_resource type="Script" uid="uid://dg08og41td2xb" path="res://Scripts/Props/prop_collision.gd" id="2_4gyqh"]
+[ext_resource type="PackedScene" uid="uid://dikhk6lr71fuf" path="res://Models/Imports/Props/Wood Crate/WoodCrateLid.glb" id="3_0rssf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4gyqh"]
+size = Vector3(0.13156891, 1.1221924, 1.8291016)
+
+[node name="CrateNormal" type="Node3D" unique_id=416683293]
+script = ExtResource("1_4gyqh")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=799507999 node_paths=PackedStringArray("parent")]
+collision_layer = 16
+collision_mask = 17
+script = ExtResource("2_4gyqh")
+parent = NodePath("..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=113669375]
+transform = Transform3D(0.8660253, -0.49999997, 0, 0.49999997, 0.8660253, 0, 0, 0, 1, 0.4318221, 0.9240598, 0)
+shape = SubResource("BoxShape3D_4gyqh")
+
+[node name="WoodCrateLid" parent="StaticBody3D" unique_id=1636355958 instance=ExtResource("3_0rssf")]
+transform = Transform3D(0.49999997, 0.86602545, 0, -0.86602545, 0.49999997, 0, 0, 0, 1, -0.23116255, 0.5352385, 0)
+
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="." unique_id=67061406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.365, 0, 0)
+radius = 0.8
+vertices = PackedVector3Array(0.54, 0, 0.7, -0.3, 0, 0.7, -0.3, 0, -0.7, 0.54, 0, -0.7)
+affect_navigation_mesh = true
+carve_navigation_mesh = true

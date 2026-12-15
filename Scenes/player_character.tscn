@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bd0adabspi0f8"]
+
+[ext_resource type="Script" uid="uid://be2u1bd1bi6vg" path="res://Scripts/playerCharacter.gd" id="1_qcwfp"]
+[ext_resource type="PackedScene" uid="uid://haw22atw5seu" path="res://Scenes/Weapons/fist_weapon.tscn" id="2_cmdk4"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_i8pyq"]
+height = 3.0
+
+[node name="PlayerCharacter" type="CharacterBody3D" unique_id=315169464 node_paths=PackedStringArray("camera") groups=["player"]]
+collision_mask = 16
+floor_constant_speed = true
+floor_max_angle = 1.4067354
+script = ExtResource("1_qcwfp")
+camera = NodePath("Camera3D")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=600986504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("CapsuleShape3D_i8pyq")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1316738576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+near = 0.1
+
+[node name="WeaponHolder" type="Marker3D" parent="Camera3D" unique_id=911553584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+
+[node name="FistWeapon" parent="Camera3D/WeaponHolder" unique_id=1273208606 node_paths=PackedStringArray("player") instance=ExtResource("2_cmdk4")]
+player = NodePath("../../..")
+
+[node name="FistWeapon" parent="." unique_id=1504133587 instance=ExtResource("2_cmdk4")]

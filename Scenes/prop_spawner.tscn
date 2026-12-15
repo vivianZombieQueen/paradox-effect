@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cith8k38mrlre"]
+
+[ext_resource type="Script" uid="uid://dcx27geild7mn" path="res://Scripts/Props/prop_spawner.gd" id="1_viaki"]
+[ext_resource type="PackedScene" uid="uid://bnsuptu3gujod" path="res://Scenes/Decor/Normal/crate_normal.tscn" id="2_6qcs4"]
+
+[node name="PropSpawner" type="Node3D" unique_id=19409736]
+script = ExtResource("1_viaki")
+props = Array[PackedScene]([ExtResource("2_6qcs4")])

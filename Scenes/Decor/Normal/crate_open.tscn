@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://c07tl1t7eldc0"]
+
+[ext_resource type="Script" uid="uid://3rxf454548m1" path="res://Scripts/Props/prop.gd" id="1_6w0sc"]
+[ext_resource type="PackedScene" uid="uid://cjd4rxwjvrlid" path="res://Models/Imports/Props/Wood Crate/WoodCrate.glb" id="2_lo47x"]
+[ext_resource type="Script" uid="uid://dg08og41td2xb" path="res://Scripts/Props/prop_collision.gd" id="2_sy11x"]
+[ext_resource type="PackedScene" uid="uid://cith8k38mrlre" path="res://Scenes/prop_spawner.tscn" id="3_6w0sc"]
+[ext_resource type="PackedScene" uid="uid://bfcx3a0gqh56g" path="res://Scenes/Decor/Normal/crate_lid.tscn" id="4_lo47x"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n1jdq"]
+margin = 0.001
+size = Vector3(1.1, 1.1, 1.1)
+
+[node name="CrateNormal" type="Node3D" unique_id=416683293 node_paths=PackedStringArray("propSpawners")]
+script = ExtResource("1_6w0sc")
+propSpawners = [NodePath("PropSpawner")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=799507999 node_paths=PackedStringArray("parent")]
+collision_layer = 16
+collision_mask = 17
+script = ExtResource("2_sy11x")
+parent = NodePath("..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=113669375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55670166, 0)
+shape = SubResource("BoxShape3D_n1jdq")
+
+[node name="WoodCrate" parent="StaticBody3D" unique_id=484082431 instance=ExtResource("2_lo47x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3292396, 0)
+
+[node name="PropSpawner" parent="." unique_id=19409736 node_paths=PackedStringArray("parent") instance=ExtResource("3_6w0sc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44924438, -0.3900062, 0)
+spawnChance = 50
+props = Array[PackedScene]([ExtResource("4_lo47x")])
+parent = NodePath("..")
+
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="." unique_id=105270690]
+radius = 0.87
+vertices = PackedVector3Array(0.55, 0, 0.55, 0.55, 0, -0.55, -0.55, 0, -0.55, -0.55, 0, 0.55)
+affect_navigation_mesh = true
+carve_navigation_mesh = true

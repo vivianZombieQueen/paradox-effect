@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bt5hf1uypx0fy"]
+
+[ext_resource type="PackedScene" uid="uid://dikhk6lr71fuf" path="res://Models/Imports/Props/Wood Crate/WoodCrateLid.glb" id="1_lh425"]
+
+[node name="WoodCrateLid" unique_id=774513191 instance=ExtResource("1_lh425")]

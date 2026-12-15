@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cmuwoy4xheaho"]
+
+[ext_resource type="Script" uid="uid://u5df33m1kw6n" path="res://Scripts/doorwayHandler.gd" id="1_5fq0n"]
+
+[node name="DoorwayHandler" type="Node3D" unique_id=948637393]
+script = ExtResource("1_5fq0n")

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bgc348vldfae3"]
+
+[ext_resource type="Script" uid="uid://01ynrtrkl1ov" path="res://Scripts/dungeonGeneration.gd" id="1_a3com"]
+[ext_resource type="PackedScene" uid="uid://cmqewxwsnqftr" path="res://Scenes/Room Types/basic_room.tscn" id="2_toig6"]
+[ext_resource type="PackedScene" uid="uid://jmowjcjlxh0n" path="res://Scenes/Room Types/skinny_room.tscn" id="3_kscnf"]
+
+[node name="DevMap" type="Node3D" unique_id=344735538]
+script = ExtResource("1_a3com")
+roomTypes = Array[PackedScene]([ExtResource("2_toig6"), ExtResource("3_kscnf")])
+maxRooms = 3

@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://bgc348vldfae3"]
+
+[ext_resource type="Script" uid="uid://01ynrtrkl1ov" path="res://Scripts/dungeonGeneration.gd" id="1_a3com"]
+[ext_resource type="PackedScene" uid="uid://cmqewxwsnqftr" path="res://Scenes/Room Types/basic_room.tscn" id="2_toig6"]
+[ext_resource type="PackedScene" uid="uid://jmowjcjlxh0n" path="res://Scenes/Room Types/skinny_room.tscn" id="3_kscnf"]
+[ext_resource type="PackedScene" uid="uid://dvx3xv2gvgswn" path="res://Scenes/Room Types/stair_room.tscn" id="4_2hqd6"]
+[ext_resource type="PackedScene" uid="uid://bd0adabspi0f8" path="res://Scenes/player_character.tscn" id="5_65yvu"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_65yvu"]
+sky_top_color = Color(0.05957534, 0.28004575, 0.5384017, 1)
+sky_horizon_color = Color(0.8715469, 0.92896867, 0.99161416, 1)
+sky_curve = 0.044595264
+sky_energy_multiplier = 1.13
+ground_bottom_color = Color(0.15493545, 0.06654244, 0.070229255, 1)
+ground_horizon_color = Color(0.66765386, 0.47154123, 0.5889253, 1)
+
+[sub_resource type="Sky" id="Sky_eeskq"]
+sky_material = SubResource("ProceduralSkyMaterial_65yvu")
+
+[sub_resource type="Environment" id="Environment_33esa"]
+background_mode = 2
+sky = SubResource("Sky_eeskq")
+ambient_light_energy = 2.31
+ssao_enabled = true
+ssao_radius = 8.83
+ssao_intensity = 3.47
+ssao_detail = 1.98
+ssao_horizon = 0.35
+ssao_light_affect = 0.92
+ssao_ao_channel_affect = 1.0
+glow_enabled = true
+glow_bloom = 0.26
+fog_enabled = true
+fog_mode = 1
+fog_light_energy = 0.18
+fog_sun_scatter = 0.44
+fog_density = 1.0
+fog_aerial_perspective = 0.357
+fog_height = 4.0
+fog_height_density = 0.02
+fog_depth_curve = 3.605001
+fog_depth_begin = 122.5
+fog_depth_end = 1055.3
+volumetric_fog_density = 0.0396
+volumetric_fog_emission_energy = 930.96
+volumetric_fog_anisotropy = 0.7
+volumetric_fog_length = 10.46
+volumetric_fog_detail_spread = 1.8025012
+volumetric_fog_ambient_inject = 0.44
+volumetric_fog_sky_affect = 0.695
+
+[node name="DevMap" type="Node3D" unique_id=344735538 groups=["game"]]
+script = ExtResource("1_a3com")
+roomTypes = Array[PackedScene]([ExtResource("2_toig6"), ExtResource("3_kscnf"), ExtResource("4_2hqd6")])
+maxRooms = 1500
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=779135331]
+environment = SubResource("Environment_33esa")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1143664358]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="PlayerCharacter" parent="." unique_id=315169464 instance=ExtResource("5_65yvu")]

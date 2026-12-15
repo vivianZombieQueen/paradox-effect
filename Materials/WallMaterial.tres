@@ -1,0 +1,23 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c0g4mpjmd8gdc"]
+
+[ext_resource type="Texture2D" uid="uid://t5ybj1cn40mr" path="res://Images/Textures/Wall/WallTexture.png" id="1_3fnuu"]
+[ext_resource type="Texture2D" uid="uid://gyvsgwdeh5o5" path="res://Images/Textures/Wall/WallTexture_HeightMap.png" id="2_fb01c"]
+[ext_resource type="Texture2D" uid="uid://ds5uqxldwppht" path="res://Images/Textures/Wall/WallTexture_NormalMap.png" id="2_jw0qw"]
+
+[resource]
+albedo_texture = ExtResource("1_3fnuu")
+metallic_specular = 0.09
+normal_enabled = true
+normal_scale = 0.61
+normal_texture = ExtResource("2_jw0qw")
+heightmap_enabled = true
+heightmap_scale = 16.0
+heightmap_deep_parallax = true
+heightmap_min_layers = 8
+heightmap_max_layers = 32
+heightmap_texture = ExtResource("2_fb01c")
+detail_enabled = true
+detail_blend_mode = 3
+uv1_scale = Vector3(0.1, 0.1, 0.1)
+uv1_triplanar = true
+uv1_world_triplanar = true

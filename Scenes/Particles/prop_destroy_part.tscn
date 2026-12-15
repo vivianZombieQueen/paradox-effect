@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bwym5tcjqs6j1"]
+
+[ext_resource type="Script" uid="uid://cku6pqwx8f88a" path="res://Scenes/Particles/prop_destroy_part.gd" id="1_pnwsf"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_iyypf"]
+angle_min = 1.0728835e-05
+angle_max = 1.0728835e-05
+direction = Vector3(0, 1, 0)
+initial_velocity_min = 4.24
+initial_velocity_max = 8.48
+collision_mode = 1
+collision_friction = 0.0
+collision_bounce = 0.18
+collision_use_scale = true
+
+[sub_resource type="SphereMesh" id="SphereMesh_sb3kr"]
+radius = 0.2
+height = 0.4
+
+[node name="propDestroyPart" type="GPUParticles3D" unique_id=2076709743]
+emitting = false
+amount = 20
+lifetime = 5.82
+one_shot = true
+explosiveness = 1.0
+randomness = 0.51
+process_material = SubResource("ParticleProcessMaterial_iyypf")
+draw_pass_1 = SubResource("SphereMesh_sb3kr")
+script = ExtResource("1_pnwsf")
+
+[connection signal="finished" from="." to="." method="_on_finished"]

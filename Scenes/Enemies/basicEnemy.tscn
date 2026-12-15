@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cdygdgytgp45h"]
+
+[ext_resource type="Script" uid="uid://6rn7usaeo6x0" path="res://Scripts/Enemies/basicEnemy.gd" id="1_82yi0"]
+[ext_resource type="Texture2D" uid="uid://ddsboyqsebvqk" path="res://icon.svg" id="2_8h0b2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_i8pyq"]
+
+[node name="BasicEnemy" type="CharacterBody3D" unique_id=1057578868 node_paths=PackedStringArray("navAgent", "updateTimer")]
+collision_layer = 2
+collision_mask = 18
+script = ExtResource("1_82yi0")
+navAgent = NodePath("NavigationAgent3D")
+updateTimer = NodePath("UpdateTarget")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1989681421]
+shape = SubResource("CapsuleShape3D_i8pyq")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1810352493]
+path_max_distance = 20.01
+avoidance_enabled = true
+radius = 1.25
+debug_enabled = true
+debug_path_custom_color = Color(1, 0, 0, 1)
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1042282354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+billboard = 1
+shaded = true
+double_sided = false
+texture = ExtResource("2_8h0b2")
+
+[node name="UpdateTarget" type="Timer" parent="." unique_id=848974126]
+wait_time = 0.1
+
+[connection signal="velocity_computed" from="NavigationAgent3D" to="." method="_on_navigation_agent_3d_velocity_computed"]
+[connection signal="timeout" from="UpdateTarget" to="." method="_on_update_target_timeout"]

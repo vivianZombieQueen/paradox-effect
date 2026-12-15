@@ -1,0 +1,540 @@
+[gd_scene format=3 uid="uid://dvx3xv2gvgswn"]
+
+[ext_resource type="Script" uid="uid://cl8q0aajnn2yj" path="res://Scripts/roomType.gd" id="1_ux11m"]
+[ext_resource type="Material" uid="uid://c0g4mpjmd8gdc" path="res://Materials/WallMaterial.tres" id="2_14kk6"]
+[ext_resource type="PackedScene" uid="uid://cmuwoy4xheaho" path="res://Scenes/doorway_handler.tscn" id="2_a2d71"]
+[ext_resource type="Material" uid="uid://c0lb1e7jbsmr5" path="res://Materials/FloorMaterial.tres" id="2_rb44o"]
+[ext_resource type="PackedScene" uid="uid://cith8k38mrlre" path="res://Scenes/prop_spawner.tscn" id="4_bdos6"]
+[ext_resource type="PackedScene" uid="uid://bnsuptu3gujod" path="res://Scenes/Decor/Normal/crate_normal.tscn" id="5_8cwn2"]
+[ext_resource type="PackedScene" uid="uid://c07tl1t7eldc0" path="res://Scenes/Decor/Normal/crate_open.tscn" id="6_03nly"]
+[ext_resource type="PackedScene" uid="uid://k2tqgposkcij" path="res://Scenes/Decor/Large/shelf_standing.tscn" id="7_33ul6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6adpt"]
+size = Vector3(6, 0.47314453, 15.975281)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i8pyq"]
+size = Vector3(16, 0.001, 25)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ux11m"]
+size = Vector3(10, 20, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bdos6"]
+size = Vector3(6, 3, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rb44o"]
+size = Vector3(0.001, 20, 15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a2d71"]
+size = Vector3(15, 20, 24)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cecs4"]
+size = Vector3(15, 30, 23)
+
+[sub_resource type="BoxMesh" id="BoxMesh_57oeh"]
+size = Vector3(16, 0.001, 25)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6adpt"]
+size = Vector3(6, 0.001, 15.805176)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ux11m"]
+material = ExtResource("2_14kk6")
+size = Vector3(6, 0.001, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_03nly"]
+material = ExtResource("2_14kk6")
+size = Vector3(10, 0.001, 20)
+
+[sub_resource type="BoxMesh" id="BoxMesh_33ul6"]
+material = ExtResource("2_14kk6")
+size = Vector3(0.001, 15, 20)
+
+[sub_resource type="BoxMesh" id="BoxMesh_a2d71"]
+material = ExtResource("2_14kk6")
+size = Vector3(6, 0.001, 16)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_14kk6"]
+size = Vector3(6, 16, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_14kk6"]
+material = ExtResource("2_14kk6")
+size = Vector3(0.001, 25, 20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8cwn2"]
+size = Vector3(0.001, 20, 25)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bdos6"]
+material = ExtResource("2_14kk6")
+size = Vector3(16, 0.001, 20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_03nly"]
+size = Vector3(16, 20, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8cwn2"]
+material = ExtResource("2_14kk6")
+size = Vector3(0.001, 10, 20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_33ul6"]
+size = Vector3(0.001, 20, 10)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rb44o"]
+material = ExtResource("2_14kk6")
+size = Vector3(6, 11, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_auh6n"]
+material = ExtResource("2_14kk6")
+size = Vector3(1, 5, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sattx"]
+material = ExtResource("2_14kk6")
+size = Vector3(1, 5, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_amaap"]
+size = Vector3(6, 11, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qjydi"]
+size = Vector3(1, 5, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5wr6x"]
+size = Vector3(1, 5, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5wr6x"]
+material = ExtResource("2_14kk6")
+size = Vector3(25, 15, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5flnl"]
+material = ExtResource("2_14kk6")
+size = Vector3(10, 5, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4hn0e"]
+material = ExtResource("2_14kk6")
+size = Vector3(11, 5, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sattx"]
+size = Vector3(25, 15, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5flnl"]
+size = Vector3(10, 5, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v8tk5"]
+size = Vector3(11, 5, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0f5pp"]
+material = ExtResource("2_14kk6")
+size = Vector3(16, 15, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_amaap"]
+material = ExtResource("2_14kk6")
+size = Vector3(6, 5, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qjydi"]
+material = ExtResource("2_14kk6")
+size = Vector3(6, 5, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4hn0e"]
+size = Vector3(16, 15, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0f5pp"]
+size = Vector3(6, 5, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sbyxr"]
+size = Vector3(6, 5, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sbyxr"]
+material = ExtResource("2_14kk6")
+size = Vector3(10, 15, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_txfem"]
+material = ExtResource("2_14kk6")
+size = Vector3(3, 5, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_21qit"]
+material = ExtResource("2_14kk6")
+size = Vector3(3, 5, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_txfem"]
+size = Vector3(10, 15, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_auh6n"]
+size = Vector3(3, 5, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_21qit"]
+size = Vector3(3, 5, 0.001)
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_rb44o"]
+resource_local_to_scene = true
+vertices = PackedVector3Array(-7.5009995, 20.420145, -7.5064363, -7.5009995, 20.420145, 16.493565, 7.4990005, 20.420145, 16.493565, 7.4990005, 20.420145, -7.5064363, -3.0009995, 0.42014575, -0.006436348, -2.7509995, 0.42014575, -7.2564363, -7.2509995, 0.42014575, -7.2564363, -7.2509995, 0.42014575, -0.006436348, -7.2509995, 1.4201458, 3.7435637, -2.2509995, 1.4201458, 3.7435637, -2.2509995, 4.170146, -7.2564363, -7.2509995, 4.170146, -7.2564363, -1.2509995, 0.42014575, 0.24356365, -1.2509995, 0.42014575, 4.2435637, 7.4990005, 0.42014575, 4.4935637, 7.4990005, 0.42014575, -7.2564363, -2.2509995, 0.67014575, 5.7435637, -7.2509995, 0.42014575, 16.493565, -7.2509995, 0.42014575, 6.5768967, -1.2509995, 0.42014575, 5.7435637, 7.4990005, 0.42014575, 16.493565)
+polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1), PackedInt32Array(7, 6, 4), PackedInt32Array(4, 6, 5), PackedInt32Array(11, 10, 8), PackedInt32Array(8, 10, 9), PackedInt32Array(12, 4, 5), PackedInt32Array(14, 13, 12), PackedInt32Array(5, 15, 12), PackedInt32Array(12, 15, 14), PackedInt32Array(9, 16, 8), PackedInt32Array(8, 16, 18), PackedInt32Array(18, 16, 17), PackedInt32Array(19, 13, 14), PackedInt32Array(14, 20, 19), PackedInt32Array(19, 20, 17), PackedInt32Array(17, 16, 19)]
+geometry_source_geometry_mode = 1
+geometry_source_group_name = &"navMesh"
+
+[node name="StairRoom" type="Node3D" unique_id=711429749 node_paths=PackedStringArray("spawnPositions", "doorHandlers", "generationDenial", "roomCollision", "propSpawners", "navMesh", "roomArea")]
+script = ExtResource("1_ux11m")
+spawnPositions = [NodePath("DoorwayMarkers/Marker3D2"), NodePath("DoorwayMarkers/Marker3D3"), NodePath("DoorwayMarkers/Marker3D4"), NodePath("DoorwayMarkers/StairwayMarker3D")]
+doorHandlers = [NodePath("DoorwayHandlers/DoorwayHandler2"), NodePath("DoorwayHandlers/DoorwayHandler3"), NodePath("DoorwayHandlers/DoorwayHandler4"), NodePath("DoorwayHandlers/StairwayHandler")]
+generationDenial = NodePath("generationDenial")
+roomCollision = NodePath("StaticBody3D")
+propSpawners = [NodePath("PropSpawners/PropSpawner"), NodePath("PropSpawners/PropSpawner2"), NodePath("PropSpawners/PropSpawner3"), NodePath("PropSpawners/PropSpawner4"), NodePath("PropSpawners/PropSpawner5")]
+navMesh = NodePath("NavigationRegion3D")
+roomArea = NodePath("roomArea")
+metadata/RoomType = "stairs"
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=185799663]
+collision_layer = 528
+collision_mask = 0
+
+[node name="stairCollision" type="CollisionShape3D" parent="StaticBody3D" unique_id=1406401613]
+transform = Transform3D(1, 0, 0, 0, 0.9659258, -0.258819, 0, 0.258819, 0.9659258, -5, 1.6631072, -0.26050535)
+shape = SubResource("BoxShape3D_6adpt")
+
+[node name="floorCollision" type="CollisionShape3D" parent="StaticBody3D" unique_id=1285205701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4995, 4.5)
+shape = SubResource("BoxShape3D_i8pyq")
+
+[node name="sideWallCollision" type="CollisionShape3D" parent="StaticBody3D" unique_id=1611733653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 10, -8)
+shape = SubResource("BoxShape3D_ux11m")
+
+[node name="stairUnderCollision" type="CollisionShape3D" parent="StaticBody3D" unique_id=733032160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1.5, -8)
+shape = SubResource("BoxShape3D_bdos6")
+
+[node name="roofCollision" type="CollisionShape3D" parent="StaticBody3D" unique_id=1787151696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 20, 4.5)
+shape = SubResource("BoxShape3D_i8pyq")
+
+[node name="sideWallCollision2" type="CollisionShape3D" parent="StaticBody3D" unique_id=713671679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.9995003, 10, -0.5004997)
+shape = SubResource("BoxShape3D_rb44o")
+
+[node name="roomArea" type="Area3D" parent="." unique_id=1221084110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
+collision_layer = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="roomArea" unique_id=992091949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 4.5)
+shape = SubResource("BoxShape3D_a2d71")
+
+[node name="generationDenial" type="ShapeCast3D" parent="." unique_id=718845142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 4)
+shape = SubResource("BoxShape3D_cecs4")
+target_position = Vector3(0, 1, 0)
+collision_mask = 512
+
+[node name="Meshes" type="Node3D" parent="." unique_id=798775844 groups=["navMesh"]]
+
+[node name="floor" type="MeshInstance3D" parent="Meshes" unique_id=1044453776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.5)
+material_override = ExtResource("2_rb44o")
+cast_shadow = 2
+mesh = SubResource("BoxMesh_57oeh")
+
+[node name="roof" type="MeshInstance3D" parent="Meshes" unique_id=886226518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 20, 4.5)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_57oeh")
+
+[node name="Stairs" type="Node3D" parent="Meshes" unique_id=315254933]
+
+[node name="stairs" type="MeshInstance3D" parent="Meshes/Stairs" unique_id=543362946]
+transform = Transform3D(1, 0, 0, 0, 0.96592575, -0.258819, 0, 0.258819, 0.96592575, -5, 1.9659688, -0.37299415)
+material_override = ExtResource("2_rb44o")
+cast_shadow = 2
+mesh = SubResource("BoxMesh_6adpt")
+
+[node name="stairWalls" type="MeshInstance3D" parent="Meshes/Stairs" unique_id=2128525860]
+transform = Transform3D(1, 0, 0, 0, -2.9802322e-08, -1.0000001, 0, 1.0000001, -2.9802322e-08, -5, 2, -8)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_ux11m")
+
+[node name="stairWalls2" type="MeshInstance3D" parent="Meshes/Stairs" unique_id=2073646951]
+transform = Transform3D(1, 0, 0, 0, -2.9802322e-08, -1.0000001, 0, 1.0000001, -2.9802322e-08, 3, 10.000001, -8)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_03nly")
+
+[node name="stairWalls3" type="MeshInstance3D" parent="Meshes/Stairs" unique_id=1944339864]
+transform = Transform3D(1, 0, 0, 0, -2.9802322e-08, -1.0000001, 0, 1.0000001, -2.9802322e-08, -8.0005, 10.000001, -0.4994998)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_33ul6")
+
+[node name="Lights" type="Node3D" parent="." unique_id=953640666]
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Lights" unique_id=445914666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 17, -6)
+light_color = Color(1, 0.94549376, 0.85080945, 1)
+light_energy = 3.0
+light_indirect_energy = 5.0
+shadow_enabled = true
+shadow_normal_bias = 0.4
+distance_fade_enabled = true
+omni_range = 60.0
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Lights" unique_id=1076125149]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 17, 15)
+light_color = Color(1, 0.94549376, 0.85080945, 1)
+light_energy = 3.0
+light_indirect_energy = 5.0
+shadow_enabled = true
+shadow_normal_bias = 0.4
+distance_fade_enabled = true
+omni_range = 25.0
+
+[node name="DoorwayMarkers" type="Node3D" parent="." unique_id=1583189314]
+
+[node name="StairwayMarker3D" type="Marker3D" parent="DoorwayMarkers" unique_id=1513348827]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -5, 4, -8)
+
+[node name="Marker3D2" type="Marker3D" parent="DoorwayMarkers" unique_id=846760129]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8, 0, 4)
+
+[node name="Marker3D3" type="Marker3D" parent="DoorwayMarkers" unique_id=1339795007]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 17)
+
+[node name="Marker3D4" type="Marker3D" parent="DoorwayMarkers" unique_id=990892730]
+transform = Transform3D(2.9802322e-08, 0, -1, 0, 1, 0, 1, 0, 2.9802322e-08, -8, 0, 12)
+
+[node name="Walls" type="Node3D" parent="." unique_id=824418400 groups=["navMesh"]]
+
+[node name="StairWall" type="StaticBody3D" parent="Walls" unique_id=439647645]
+collision_layer = 16
+collision_mask = 0
+
+[node name="wall" type="MeshInstance3D" parent="Walls/StairWall" unique_id=2000084028]
+transform = Transform3D(1, 0, 0, 0, -2.9802322e-08, -1.0000001, 0, 1.0000001, -2.9802322e-08, -5, 12.000001, -8)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_a2d71")
+
+[node name="stairEntryCollision" type="CollisionShape3D" parent="Walls/StairWall" unique_id=335546374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 12, -8)
+shape = SubResource("BoxShape3D_14kk6")
+
+[node name="Wall2" type="StaticBody3D" parent="Walls" unique_id=1498463418]
+collision_layer = 16
+collision_mask = 0
+
+[node name="wall2" type="MeshInstance3D" parent="Walls/Wall2" unique_id=427265176]
+transform = Transform3D(1, 0, 0, 0, -2.9802322e-08, -1.0000001, 0, 1.0000001, -2.9802322e-08, 7.9995003, 10.000001, 4.4995008)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_14kk6")
+
+[node name="wallCollision2" type="CollisionShape3D" parent="Walls/Wall2" unique_id=1845261671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.0005, 10, 4.4995003)
+shape = SubResource("BoxShape3D_8cwn2")
+
+[node name="Wall3" type="StaticBody3D" parent="Walls" unique_id=92586424]
+collision_layer = 16
+collision_mask = 0
+
+[node name="wall3" type="MeshInstance3D" parent="Walls/Wall3" unique_id=419850643]
+transform = Transform3D(1, 0, 0, 0, -2.9802322e-08, -1.0000001, 0, 1.0000001, -2.9802322e-08, 0, 10.000001, 17)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_bdos6")
+
+[node name="wallCollision3" type="CollisionShape3D" parent="Walls/Wall3" unique_id=935320914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0009994507, 10, 16.999)
+shape = SubResource("BoxShape3D_03nly")
+
+[node name="Wall4" type="StaticBody3D" parent="Walls" unique_id=465016814]
+collision_layer = 16
+collision_mask = 0
+
+[node name="wall4" type="MeshInstance3D" parent="Walls/Wall4" unique_id=2121085732]
+transform = Transform3D(1, 0, 0, 0, -2.9802322e-08, -1.0000001, 0, 1.0000001, -2.9802322e-08, -8.0005, 10.000001, 12.0005)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_8cwn2")
+
+[node name="wallCollision4" type="CollisionShape3D" parent="Walls/Wall4" unique_id=1157716786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.9995003, 10, 11.9995)
+shape = SubResource("BoxShape3D_33ul6")
+
+[node name="Doorways" type="Node3D" parent="." unique_id=1753746852]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="StairDoorway" type="StaticBody3D" parent="Doorways" unique_id=432261764]
+visible = false
+collision_layer = 2147483648
+collision_mask = 0
+
+[node name="top" type="MeshInstance3D" parent="Doorways/StairDoorway" unique_id=1442059013]
+transform = Transform3D(-2.1855692e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855692e-07, 7.9995003, 14.4995, -5.0000014)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_rb44o")
+
+[node name="left" type="MeshInstance3D" parent="Doorways/StairDoorway" unique_id=289172544]
+transform = Transform3D(-2.1855692e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855692e-07, 7.9995, 6.4995003, -7.5000014)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_auh6n")
+
+[node name="right" type="MeshInstance3D" parent="Doorways/StairDoorway" unique_id=2081120003]
+transform = Transform3D(-2.1855692e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855692e-07, 7.9995003, 6.4995003, -2.5000017)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_sattx")
+
+[node name="topCollision" type="CollisionShape3D" parent="Doorways/StairDoorway" unique_id=1164924430]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.9999995, 14.5, -5)
+shape = SubResource("BoxShape3D_amaap")
+
+[node name="leftCollision" type="CollisionShape3D" parent="Doorways/StairDoorway" unique_id=2105725992]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8, 6.5, -7.4999995)
+shape = SubResource("BoxShape3D_qjydi")
+
+[node name="rightCollision" type="CollisionShape3D" parent="Doorways/StairDoorway" unique_id=1748353822]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8, 6.5, -2.5)
+shape = SubResource("BoxShape3D_5wr6x")
+
+[node name="Doorway2" type="StaticBody3D" parent="Doorways" unique_id=1969896769]
+visible = false
+collision_layer = 2147483648
+collision_mask = 0
+
+[node name="top" type="MeshInstance3D" parent="Doorways/Doorway2" unique_id=1220089402]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5000005, 12.4995, 7.9995003)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_5wr6x")
+
+[node name="left" type="MeshInstance3D" parent="Doorways/Doorway2" unique_id=1862780491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0000002, 2.4995003, 7.9994993)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_5flnl")
+
+[node name="right" type="MeshInstance3D" parent="Doorways/Doorway2" unique_id=546646637]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.5, 2.4995003, 7.9995)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_4hn0e")
+
+[node name="topCollision" type="CollisionShape3D" parent="Doorways/Doorway2" unique_id=1793777764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5000005, 12.5, 8)
+shape = SubResource("BoxShape3D_sattx")
+
+[node name="leftCollision" type="CollisionShape3D" parent="Doorways/Doorway2" unique_id=922787351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9999998, 2.5, 8)
+shape = SubResource("BoxShape3D_5flnl")
+
+[node name="rightCollision" type="CollisionShape3D" parent="Doorways/Doorway2" unique_id=330850960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.5, 2.5, 7.9999995)
+shape = SubResource("BoxShape3D_v8tk5")
+
+[node name="Doorway3" type="StaticBody3D" parent="Doorways" unique_id=521808]
+visible = false
+collision_layer = 2147483648
+collision_mask = 0
+
+[node name="top" type="MeshInstance3D" parent="Doorways/Doorway3" unique_id=1227250834]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -16.9995, 12.4995, -7.430718e-07)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_0f5pp")
+
+[node name="left" type="MeshInstance3D" parent="Doorways/Doorway3" unique_id=1937197589]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -16.9995, 2.4995003, 4.999999)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_amaap")
+
+[node name="right" type="MeshInstance3D" parent="Doorways/Doorway3" unique_id=1579233940]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -16.9995, 2.4995003, -5.000001)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_qjydi")
+
+[node name="topCollision" type="CollisionShape3D" parent="Doorways/Doorway3" unique_id=1489503190]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -17, 12.5, 0)
+shape = SubResource("BoxShape3D_4hn0e")
+
+[node name="leftCollision" type="CollisionShape3D" parent="Doorways/Doorway3" unique_id=305382710]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -17, 2.5, 5)
+shape = SubResource("BoxShape3D_0f5pp")
+
+[node name="rightCollision" type="CollisionShape3D" parent="Doorways/Doorway3" unique_id=1058678250]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -17, 2.5, -5)
+shape = SubResource("BoxShape3D_sbyxr")
+
+[node name="Doorway4" type="StaticBody3D" parent="Doorways" unique_id=1153015345]
+visible = false
+collision_layer = 2147483648
+collision_mask = 0
+
+[node name="top" type="MeshInstance3D" parent="Doorways/Doorway4" unique_id=2134657706]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, -12.000001, 12.4995, -7.9995008)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_sbyxr")
+
+[node name="left" type="MeshInstance3D" parent="Doorways/Doorway4" unique_id=1438485971]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, -15.5, 2.4995003, -7.9995003)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_txfem")
+
+[node name="right" type="MeshInstance3D" parent="Doorways/Doorway4" unique_id=656149487]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, -8.500001, 2.4995003, -7.999501)
+cast_shadow = 2
+mesh = SubResource("BoxMesh_21qit")
+
+[node name="topCollision" type="CollisionShape3D" parent="Doorways/Doorway4" unique_id=1618032110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 12.5, -7.9999995)
+shape = SubResource("BoxShape3D_txfem")
+
+[node name="rightCollision" type="CollisionShape3D" parent="Doorways/Doorway4" unique_id=762692258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 2.5, -7.9999995)
+shape = SubResource("BoxShape3D_auh6n")
+
+[node name="leftCollision" type="CollisionShape3D" parent="Doorways/Doorway4" unique_id=1986583302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.5, 2.5, -7.9999995)
+shape = SubResource("BoxShape3D_21qit")
+
+[node name="DoorwayHandlers" type="Node3D" parent="." unique_id=25442053]
+
+[node name="DoorwayHandler2" parent="DoorwayHandlers" unique_id=948637393 node_paths=PackedStringArray("defaultWall", "doorwayWall") instance=ExtResource("2_a2d71")]
+defaultWall = NodePath("../../Walls/Wall2")
+doorwayWall = NodePath("../../Doorways/Doorway2")
+
+[node name="DoorwayHandler3" parent="DoorwayHandlers" unique_id=2140642745 node_paths=PackedStringArray("defaultWall", "doorwayWall") instance=ExtResource("2_a2d71")]
+defaultWall = NodePath("../../Walls/Wall3")
+doorwayWall = NodePath("../../Doorways/Doorway3")
+
+[node name="DoorwayHandler4" parent="DoorwayHandlers" unique_id=1347703174 node_paths=PackedStringArray("defaultWall", "doorwayWall") instance=ExtResource("2_a2d71")]
+defaultWall = NodePath("../../Walls/Wall4")
+doorwayWall = NodePath("../../Doorways/Doorway4")
+
+[node name="StairwayHandler" parent="DoorwayHandlers" unique_id=1307189233 node_paths=PackedStringArray("defaultWall", "doorwayWall") instance=ExtResource("2_a2d71")]
+defaultWall = NodePath("../../Walls/StairWall")
+doorwayWall = NodePath("../../Doorways/StairDoorway")
+
+[node name="PropSpawners" type="Node3D" parent="." unique_id=521894679]
+
+[node name="PropSpawner" parent="PropSpawners" unique_id=19409736 instance=ExtResource("4_bdos6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -5)
+spawnChance = 70
+props = Array[PackedScene]([ExtResource("5_8cwn2"), ExtResource("6_03nly")])
+rotationMin = -180.0
+rotationMax = 180.0
+scaleMax = 1.3
+
+[node name="PropSpawner2" parent="PropSpawners" unique_id=447606776 instance=ExtResource("4_bdos6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+spawnChance = 50
+props = Array[PackedScene]([ExtResource("5_8cwn2"), ExtResource("6_03nly"), ExtResource("7_33ul6")])
+rotationMin = -360.0
+rotationMax = 360.0
+scaleMax = 1.5
+
+[node name="PropSpawner3" parent="PropSpawners" unique_id=509340844 instance=ExtResource("4_bdos6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 2)
+spawnChance = 40
+props = Array[PackedScene]([ExtResource("5_8cwn2"), ExtResource("6_03nly")])
+rotationMin = -360.0
+rotationMax = 360.0
+scaleMax = 1.5
+
+[node name="PropSpawner4" parent="PropSpawners" unique_id=1884831587 instance=ExtResource("4_bdos6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 13)
+spawnChance = 20
+props = Array[PackedScene]([ExtResource("5_8cwn2"), ExtResource("6_03nly"), ExtResource("7_33ul6")])
+rotationMin = -120.0
+rotationMax = 60.0
+scaleMax = 1.3
+
+[node name="PropSpawner5" parent="PropSpawners" unique_id=834601955 instance=ExtResource("4_bdos6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.4791813, 0, 15.605188)
+spawnChance = 5
+rotationMin = -50.0
+rotationMax = 145.0
+scaleMax = 2.0
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1213163045]
+navigation_mesh = SubResource("NavigationMesh_rb44o")

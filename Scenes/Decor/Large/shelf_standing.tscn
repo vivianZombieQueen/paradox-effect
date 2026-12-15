@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://k2tqgposkcij"]
+
+[ext_resource type="PackedScene" uid="uid://bxyfqaa7nb28p" path="res://Models/Imports/Props/Shelf/ShelfJoined.glb" id="1_3evpf"]
+[ext_resource type="Script" uid="uid://3rxf454548m1" path="res://Scripts/Props/prop.gd" id="1_7ewsk"]
+[ext_resource type="Script" uid="uid://dg08og41td2xb" path="res://Scripts/Props/prop_collision.gd" id="2_tvpll"]
+[ext_resource type="PackedScene" uid="uid://cith8k38mrlre" path="res://Scenes/prop_spawner.tscn" id="4_g068c"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7ewsk"]
+size = Vector3(3.421875, 4, 1.8857422)
+
+[node name="ShelfParent" type="Node3D" unique_id=1420389798 node_paths=PackedStringArray("propSpawners")]
+script = ExtResource("1_7ewsk")
+propSpawners = [NodePath("PropSpawner"), NodePath("PropSpawner2"), NodePath("PropSpawner3"), NodePath("PropSpawner4"), NodePath("PropSpawner5"), NodePath("PropSpawner6")]
+health = 500.0
+
+[node name="ShelfStatic" type="StaticBody3D" parent="." unique_id=1000033530 node_paths=PackedStringArray("parent")]
+collision_layer = 16
+collision_mask = 20
+script = ExtResource("2_tvpll")
+parent = NodePath("..")
+
+[node name="ShelfJoined" parent="ShelfStatic" unique_id=1622257805 instance=ExtResource("1_3evpf")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ShelfStatic" unique_id=2048244692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9990234, 0)
+shape = SubResource("BoxShape3D_7ewsk")
+
+[node name="PropSpawner" parent="." unique_id=19409736 node_paths=PackedStringArray("parent") instance=ExtResource("4_g068c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.80783653, 0.2090205, 0)
+parent = NodePath("..")
+rotationMin = -325.0
+rotationMax = 280.0
+
+[node name="PropSpawner2" parent="." unique_id=700856671 node_paths=PackedStringArray("parent") instance=ExtResource("4_g068c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85302925, 0.2090205, 0)
+parent = NodePath("..")
+rotationMin = -325.0
+rotationMax = 280.0
+
+[node name="PropSpawner3" parent="." unique_id=1559114634 node_paths=PackedStringArray("parent") instance=ExtResource("4_g068c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5988145, 1.4405468, 0)
+parent = NodePath("..")
+rotationMin = -325.0
+rotationMax = 280.0
+
+[node name="PropSpawner4" parent="." unique_id=1809755808 node_paths=PackedStringArray("parent") instance=ExtResource("4_g068c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.84738207, 1.4405468, 0)
+parent = NodePath("..")
+rotationMin = -325.0
+rotationMax = 280.0
+
+[node name="PropSpawner5" parent="." unique_id=1001768749 node_paths=PackedStringArray("parent") instance=ExtResource("4_g068c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.84738207, 2.6777222, 0)
+parent = NodePath("..")
+rotationMin = -325.0
+rotationMax = 280.0
+
+[node name="PropSpawner6" parent="." unique_id=230524426 node_paths=PackedStringArray("parent") instance=ExtResource("4_g068c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9151697, 2.6777222, 0)
+parent = NodePath("..")
+rotationMin = -325.0
+rotationMax = 280.0
+
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="." unique_id=590974503]
+radius = 1.75
+height = 4.0
+vertices = PackedVector3Array(-1.7, 0, -0.9, -1.7, 0, 0.9, 1.7, 0, 0.9, 1.7, 0, -0.9)
+affect_navigation_mesh = true
+carve_navigation_mesh = true
